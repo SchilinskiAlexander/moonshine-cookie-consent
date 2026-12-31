@@ -4,6 +4,8 @@
 
 Согласие на cookie с Google Tag Manager и Consent Mode v2 для [MoonShine](https://getmoonshine.app) v5 (Laravel 13).
 
+![moonshine-cookie-consent: Снимок экрана 1](https://raw.githubusercontent.com/SchilinskiAlexander/moonshine-cookie-consent/main/docs/images/cookie-consent-log.png)
+
 ## Возможности
 
 - **Consent Mode v2 (Basic):** GTM загружается только после того, как посетитель разрешит хотя бы статистику или маркетинг, — до этого соединения с Google нет. При сохраненном согласии он загружается сразу, иначе — сразу после согласия в баннере. Значения Consent Mode (все, кроме необходимых, `denied`, затем обновление) все равно задаются, чтобы теги учитывали выбор по категориям.

@@ -4,6 +4,8 @@
 
 Cookie consent with Google Tag Manager and Consent Mode v2 for [MoonShine](https://getmoonshine.app) v5 (Laravel 13).
 
+![moonshine-cookie-consent: Screenshot 1](https://raw.githubusercontent.com/SchilinskiAlexander/moonshine-cookie-consent/main/docs/images/cookie-consent-log.png)
+
 ## Features
 
 - **Consent Mode v2 (Basic):** GTM is only loaded once the visitor allows at least statistics or marketing – before that there is no connection to Google. With stored consent it loads immediately, otherwise right after consent is given in the banner. The Consent Mode values (everything except necessary `denied`, then update) are still set so that the tags respect the selection per category.
